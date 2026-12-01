@@ -114,16 +114,21 @@ CVE-2026-12087,review,low,a:pevans:socket(low)
 CVE-2026-12352,review,low,a:digi:one_sp_/_sp_ia_/_ia(low)|a:digi:portserver_ts_1/2/4(low)
 CVE-2026-124281,review,low,a:elecbrakes:eb2(low)|a:elecbrakes:vm1(low)|o:elecbrakes:elbc2000_firmware(low)
 CVE-2026-12473,review,low,a:open_health_imaging_foundation:dicom_web_viewer_framework(low)
+CVE-2026-125130,not in NVD corpus,,
 CVE-2026-125132,review,low,a:libumqtt:libumqtt(low)
 CVE-2026-125273,review,low,a:elecbrakes:eb2(low)|a:elecbrakes:vm1(low)|o:elecbrakes:elbc2000_firmware(low)
 CVE-2026-12562,review,low,a:toptech:multiload_ii+(low)|a:toptech:rcu_ii+(low)
 CVE-2026-12578,review,low,a:deltaww:dtmsoft(low)
 CVE-2026-126088,review,low,o:autonomy_logic:openplc_runtime_firmware(low)
+CVE-2026-126500,not in NVD corpus,,
 CVE-2026-12659,review,low,a:rockwellautomation:the_flex_5000_ethernet/ip_adapter(low)
 CVE-2026-12661,review,low,a:rockwellautomation:factorytalk_historian_machine_edition(low)
 CVE-2026-12663,review,low,a:rockwellautomation:controlflash(low)
 CVE-2026-12705,review,low,a:abb:knx_update_tool(low)
 CVE-2026-127280,review,low,a:automationdirect:c-more_ea9_programming(low)
+CVE-2026-128050,not in NVD corpus,,
+CVE-2026-128061,not in NVD corpus,,
+CVE-2026-128062,not in NVD corpus,,
 CVE-2026-12818,feed,medium,o:deltaww:dvp-12se_firmware(medium)
 CVE-2026-12819,feed,medium,o:deltaww:dvp-12se_firmware(medium)
 CVE-2026-12927,review,low,a:schneider-electric:igss_definition(low)
@@ -357,6 +362,7 @@ CVE-2026-78557,review,low,a:siemens:industrial_edge_app_publisher(low)
 CVE-2026-7891,no usable vendor/product in CNA data,,
 CVE-2026-79959,review,low,o:botslab:g980h_firmware(low)
 CVE-2026-80465,review,low,a:siemens:mendix_saml(low)
+CVE-2026-80466,review,low,a:wago:0750-811x-xxxx-xxxx(low)|a:wago:0750-821x-xxx-xxx(low)|a:wago:0762-340x(low)|a:wago:0762-420x-8000-000x(low)|a:wago:0762-430x-8000-000x(low)|a:wago:0762-520x-8000-000x(low)|a:wago:0762-530x-8000-000x(low)|a:wago:0762-620x-8000-000x(low)|a:wago:0762-630x-8000-000x(low)|o:wago:0751-9x01_firmware(low)|o:wago:752-8303/8000-0002_firmware(low)
 CVE-2026-8065,feed,medium,o:hitachienergy:rtu520_firmware(medium)|o:hitachienergy:rtu530_firmware(medium)|o:hitachienergy:rtu540_firmware(medium)|o:hitachienergy:rtu560_firmware(medium)
 CVE-2026-8066,feed,medium,o:hitachienergy:rtu520_firmware(medium)|o:hitachienergy:rtu530_firmware(medium)|o:hitachienergy:rtu540_firmware(medium)|o:hitachienergy:rtu560_firmware(medium)
 CVE-2026-8067,feed,medium,o:hitachienergy:rtu520_firmware(medium)|o:hitachienergy:rtu530_firmware(medium)|o:hitachienergy:rtu540_firmware(medium)|o:hitachienergy:rtu560_firmware(medium)
@@ -400,6 +406,7 @@ CVE-2026-8805,review,low,o:mitsubishielectric:mitsubishi_electric_melsec_iq-f_se
 CVE-2026-8806,review,low,o:mitsubishielectric:mitsubishi_electric_melsec_iq-f_series_fx5-enet/ip_ethernet_module_fx5-enet/ip_firmware(low)
 CVE-2026-88259,review,low,o:carecam:hmt.cm2507_firmware(low)
 CVE-2026-88761,review,low,o:botslab:g980h_firmware(low)
+CVE-2026-88850,review,low,a:wago:0750-811x-xxxx-xxxx(low)|a:wago:0750-821x-xxx-xxx(low)|a:wago:0762-340x(low)|a:wago:0762-420x-8000-000x(low)|a:wago:0762-430x-8000-000x(low)|a:wago:0762-520x-8000-000x(low)|a:wago:0762-530x-8000-000x(low)|a:wago:0762-620x-8000-000x(low)|a:wago:0762-630x-8000-000x(low)|o:wago:0751-9x01_firmware(low)|o:wago:752-8303/8000-0002_firmware(low)
 CVE-2026-88956,review,low,o:botslab:g980h_firmware(low)
 CVE-2026-89196,feed,high,a:siemens:ruggedcom_crossbow(high)
 CVE-2026-89197,feed,high,a:siemens:ruggedcom_crossbow(high)
