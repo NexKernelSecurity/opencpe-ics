@@ -422,7 +422,7 @@ CVE-2026-10577,Awaiting Analysis,0,0,False,2026-07-14,Rockwell Automation,ICSA-2
 CVE-2026-105960,Awaiting Analysis,0,0,False,2026-10-20,HMS Networks,ICSA-26-293-01,True
 CVE-2026-106087,Deferred,0,0,False,2026-10-27,Hitachi Energy,ICSA-26-302-02,True
 CVE-2026-106174,Awaiting Analysis,0,4,False,2026-08-11,Siemens,ICSA-26-225-06,False
-CVE-2026-106175,Awaiting Analysis,0,150,False,2026-11-10,Siemens,ICSA-26-321-07,False
+CVE-2026-106175,Awaiting Analysis,0,29,False,2026-11-10,Siemens,ICSA-26-321-07,False
 CVE-2026-10714,Awaiting Analysis,0,0,False,2026-07-21,Rockwell Automation,ICSA-26-202-07,True
 CVE-2026-107333,Awaiting Analysis,0,0,False,2026-10-07,CISA,ICSA-26-280-01,True
 CVE-2026-107334,Awaiting Analysis,0,0,False,2026-10-07,CISA,ICSA-26-280-01,True
@@ -553,7 +553,6 @@ CVE-2026-19553,Awaiting Analysis,0,0,True,2026-10-13,Siemens,ICSA-26-295-11,Fals
 CVE-2026-19670,Awaiting Analysis,0,0,False,2026-08-18,CISA,ICSA-26-230-01,True
 CVE-2026-19671,Awaiting Analysis,0,0,False,2026-08-18,CISA,ICSA-26-230-01,True
 CVE-2026-20744,Deferred,0,0,False,2026-07-07,Hydro-Québec,ICSA-26-188-01,True
-CVE-2026-21404,Analyzed,1,0,False,2026-06-04,NAVTOR,ICSA-26-155-01,False
 CVE-2026-21653,Awaiting Analysis,0,0,False,2026-07-23,Johnson Controls,ICSA-26-204-01,True
 CVE-2026-21655,Awaiting Analysis,0,0,False,2026-07-23,Johnson Controls,ICSA-26-204-01,True
 CVE-2026-21662,Analyzed,1,0,False,2026-07-30,Johnson Controls Inc.,ICSA-26-211-02,False
