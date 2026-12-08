@@ -1173,7 +1173,7 @@ CVE-2026-63550,Awaiting Analysis,0,0,True,2026-07-30,MZ Automation GmbH,ICSA-26-
 CVE-2026-63559,Awaiting Analysis,0,0,False,2026-07-30,o6 Automation GmbH,ICSA-26-211-08,True
 CVE-2026-63713,Awaiting Analysis,0,0,False,2026-09-29,Toptech Systems,ICSA-26-272-02,True
 CVE-2026-63774,Awaiting Analysis,0,0,False,2026-11-03,Subnet Solutions,ICSA-26-307-01,True
-CVE-2026-63810,Undergoing Analysis,0,0,True,2026-10-13,Siemens,ICSA-26-295-11,False
+CVE-2026-63810,Analyzed,11,0,True,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-64279,Modified,6,0,False,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-64317,Modified,12,0,False,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-64370,Modified,12,0,False,2026-10-13,Siemens,ICSA-26-295-11,False
