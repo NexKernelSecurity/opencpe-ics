@@ -12,7 +12,6 @@ CVE-2025-13162,review,low,a:abb:800xa_for_advant_master(low)|a:abb:control_build
 CVE-2025-14272,review,low,a:rockwellautomation:factorytalk_analytics_pavilionx(low)
 CVE-2025-15649,review,low,a:pmqs:iouncompressunzip(low)
 CVE-2025-36539,feed,medium,a:aveva:pi_data_archive(low)|a:aveva:pi_server(medium)
-CVE-2025-40808,feed,medium,o:siemens:siprotec_5_6md85_firmware(low)|o:siemens:siprotec_5_6md85_firmware(medium)|o:siemens:siprotec_5_6md86_firmware(low)|o:siemens:siprotec_5_6md86_firmware(medium)|o:siemens:siprotec_5_6md89_firmware(low)|o:siemens:siprotec_5_6md89_firmware(medium)|o:siemens:siprotec_5_6mu85_firmware(low)|o:siemens:siprotec_5_6mu85_firmware(medium)|o:siemens:siprotec_5_7ke85_firmware(low)|o:siemens:siprotec_5_7ke85_firmware(medium)|o:siemens:siprotec_5_7sa82_firmware(low)|o:siemens:siprotec_5_7sa82_firmware(medium)|o:siemens:siprotec_5_7sa86_firmware(low)|o:siemens:siprotec_5_7sa86_firmware(medium)|o:siemens:siprotec_5_7sa87_firmware(low)|o:siemens:siprotec_5_7sa87_firmware(medium)|o:siemens:siprotec_5_7sd82_firmware(low)|o:siemens:siprotec_5_7sd82_firmware(medium)|o:siemens:siprotec_5_7sd86_firmware(low)|o:siemens:siprotec_5_7sd86_firmware(medium)|o:siemens:siprotec_5_7sd87_firmware(low)|o:siemens:siprotec_5_7sd87_firmware(medium)|o:siemens:siprotec_5_7sj81_firmware(low)|o:siemens:siprotec_5_7sj81_firmware(medium)|o:siemens:siprotec_5_7sj82_firmware(low)|o:siemens:siprotec_5_7sj82_firmware(medium)|o:siemens:siprotec_5_7sj85_firmware(low)|o:siemens:siprotec_5_7sj85_firmware(medium)|o:siemens:siprotec_5_7sj86_firmware(low)|o:siemens:siprotec_5_7sj86_firmware(medium)|o:siemens:siprotec_5_7sk82_firmware(low)|o:siemens:siprotec_5_7sk82_firmware(medium)|o:siemens:siprotec_5_7sk85_firmware(low)|o:siemens:siprotec_5_7sk85_firmware(medium)|o:siemens:siprotec_5_7sl82_firmware(low)|o:siemens:siprotec_5_7sl82_firmware(medium)|o:siemens:siprotec_5_7sl86_firmware(low)|o:siemens:siprotec_5_7sl86_firmware(medium)|o:siemens:siprotec_5_7sl87_firmware(low)|o:siemens:siprotec_5_7sl87_firmware(medium)|o:siemens:siprotec_5_7ss85_firmware(low)|o:siemens:siprotec_5_7ss85_firmware(medium)|o:siemens:siprotec_5_7st85_firmware(low)|o:siemens:siprotec_5_7st85_firmware(medium)|o:siemens:siprotec_5_7st86_firmware(low)|o:siemens:siprotec_5_7sx82_firmware(medium)|o:siemens:siprotec_5_7sx85_firmware(low)|o:siemens:siprotec_5_7sx85_firmware(medium)|o:siemens:siprotec_5_7sy82_firmware(low)|o:siemens:siprotec_5_7um85_firmware(low)|o:siemens:siprotec_5_7um85_firmware(medium)|o:siemens:siprotec_5_7ut82_firmware(low)|o:siemens:siprotec_5_7ut82_firmware(medium)|o:siemens:siprotec_5_7ut85_firmware(low)|o:siemens:siprotec_5_7ut85_firmware(medium)|o:siemens:siprotec_5_7ut86_firmware(low)|o:siemens:siprotec_5_7ut86_firmware(medium)|o:siemens:siprotec_5_7ut87_firmware(low)|o:siemens:siprotec_5_7ut87_firmware(medium)|o:siemens:siprotec_5_7ve85_firmware(low)|o:siemens:siprotec_5_7ve85_firmware(medium)|o:siemens:siprotec_5_7vk87_firmware(low)|o:siemens:siprotec_5_7vk87_firmware(medium)|o:siemens:siprotec_5_7vu85_firmware(low)|o:siemens:siprotec_5_compact_7sx800_firmware(medium)
 CVE-2025-40945,feed,high,a:siemens:designcenter_nx(low)|a:siemens:simcenter_3d(medium)|a:siemens:simcenter_nastran(high)|a:siemens:simcenter_star-ccm+_viewer(medium)|a:siemens:solid_edge_se2025(high)|a:siemens:solid_edge_se2026(high)|a:siemens:teamcenter_visualization(high)|a:siemens:tecnomatix_plant_simulation(high)|a:siemens:tecnomatix_plant_simulation(low)|a:siemens:tecnomatix_process_simulate(low)|o:siemens:comos_v10.4.5_firmware(low)|o:siemens:comos_v10.6_firmware(low)|o:siemens:simcenter_femap_v2506_firmware(low)|o:siemens:simcenter_femap_v2512_firmware(low)|o:siemens:teamcenter_visualization_v2506_firmware(low)|o:siemens:teamcenter_visualization_v2512_firmware(low)
 CVE-2025-44019,feed,medium,a:aveva:pi_data_archive(low)|a:aveva:pi_server(medium)
 CVE-2025-7064,review,low,a:abb:freelance(low)
@@ -60,6 +59,7 @@ CVE-2026-105664,review,low,a:guangzhou_juan_iot:eseecloud_app(low)|o:guangzhou_j
 CVE-2026-105667,review,low,a:j4care:dcm4chee-arc-light(low)
 CVE-2026-10573,review,low,a:rockwellautomation:1734_point_i/o(low)
 CVE-2026-10577,review,low,o:rockwellautomation:1715_ethernet/ip_communications_module_firmware(low)
+CVE-2026-105819,not in NVD corpus,,
 CVE-2026-105960,review,low,a:hms-networks:pcan_windows_can_device_drivers(low)|a:hms-networks:peak-system_device_driver_setup(low)
 CVE-2026-106087,review,low,o:hitachienergy:tro610_firmware(low)|o:hitachienergy:tro620_firmware(low)|o:hitachienergy:tro670_firmware(low)
 CVE-2026-10714,feed,high,a:rockwellautomation:factorytalk_services_platform(high)
@@ -106,12 +106,15 @@ CVE-2026-11833,feed,high,a:yokogawa:ci_server(low)|a:yokogawa:fast/tools(high)
 CVE-2026-11889,review,low,a:salto:proaccess_space(low)
 CVE-2026-119055,feed,medium,a:schneider-electric:ecostruxure_power_build_-_rapsody(medium)
 CVE-2026-11917,feed,medium,a:rockwellautomation:thinmanager(medium)
+CVE-2026-119676,not in NVD corpus,,
 CVE-2026-120157,feed,high,a:dorsettcontrols:infoscan(high)
 CVE-2026-120255,feed,high,a:dorsettcontrols:infoscan(high)
 CVE-2026-120260,feed,high,a:dorsettcontrols:infoscan(high)
 CVE-2026-120271,feed,high,a:dorsettcontrols:infoscan(high)
 CVE-2026-120298,feed,high,a:dorsettcontrols:infoscan(high)
 CVE-2026-12087,review,low,a:pevans:socket(low)
+CVE-2026-120992,not in NVD corpus,,
+CVE-2026-123004,not in NVD corpus,,
 CVE-2026-12352,review,low,a:digi:one_sp_/_sp_ia_/_ia(low)|a:digi:portserver_ts_1/2/4(low)
 CVE-2026-124281,review,low,a:elecbrakes:eb2(low)|a:elecbrakes:vm1(low)|o:elecbrakes:elbc2000_firmware(low)
 CVE-2026-12473,review,low,a:open_health_imaging_foundation:dicom_web_viewer_framework(low)
@@ -122,11 +125,19 @@ CVE-2026-125132,review,low,a:libumqtt:libumqtt(low)
 CVE-2026-125273,review,low,a:elecbrakes:eb2(low)|a:elecbrakes:vm1(low)|o:elecbrakes:elbc2000_firmware(low)
 CVE-2026-12562,review,low,a:toptech:multiload_ii+(low)|a:toptech:rcu_ii+(low)
 CVE-2026-12578,review,low,a:deltaww:dtmsoft(low)
+CVE-2026-125935,not in NVD corpus,,
+CVE-2026-125936,not in NVD corpus,,
+CVE-2026-125937,not in NVD corpus,,
+CVE-2026-125938,not in NVD corpus,,
 CVE-2026-126088,review,low,o:autonomy_logic:openplc_runtime_firmware(low)
 CVE-2026-126500,review,low,a:offis_dcmtk:toolkit(low)
 CVE-2026-12659,review,low,a:rockwellautomation:the_flex_5000_ethernet/ip_adapter(low)
 CVE-2026-12661,review,low,a:rockwellautomation:factorytalk_historian_machine_edition(low)
 CVE-2026-12663,review,low,a:rockwellautomation:controlflash(low)
+CVE-2026-126927,not in NVD corpus,,
+CVE-2026-126928,not in NVD corpus,,
+CVE-2026-126929,not in NVD corpus,,
+CVE-2026-126930,not in NVD corpus,,
 CVE-2026-12705,review,low,a:abb:knx_update_tool(low)
 CVE-2026-127280,review,low,a:automationdirect:c-more_ea9_programming(low)
 CVE-2026-128050,review,low,a:innovar_healthcare:bridgelink(low)|a:nextgen_healthcare:mirth_connect(low)|a:open_integration_engine:engine(low)
@@ -138,7 +149,11 @@ CVE-2026-12927,review,low,a:schneider-electric:igss_definition(low)
 CVE-2026-12948,feed,medium,o:digi:one_ia_firmware(low)|o:digi:one_ia_firmware(medium)|o:digi:one_sp_firmware(low)|o:digi:one_sp_firmware(medium)|o:digi:one_sp_ia_firmware(low)|o:digi:portserver_ts_firmware(medium)
 CVE-2026-129519,not in NVD corpus,,
 CVE-2026-129713,review,low,o:danfoss:ak-sm8xxa_firmware(low)
+CVE-2026-129747,not in NVD corpus,,
 CVE-2026-130431,not in NVD corpus,,
+CVE-2026-130825,not in NVD corpus,,
+CVE-2026-130826,not in NVD corpus,,
+CVE-2026-130827,not in NVD corpus,,
 CVE-2026-13137,feed,medium,o:hitachienergy:rtu520_firmware(medium)|o:hitachienergy:rtu530_firmware(medium)|o:hitachienergy:rtu540_firmware(medium)|o:hitachienergy:rtu560_firmware(medium)
 CVE-2026-13162,review,low,a:hitachienergy:coretec_4(low)|a:hitachienergy:coretec_5(low)
 CVE-2026-131908,not in NVD corpus,,
@@ -150,12 +165,14 @@ CVE-2026-133559,not in NVD corpus,,
 CVE-2026-133567,not in NVD corpus,,
 CVE-2026-134586,not in NVD corpus,,
 CVE-2026-134901,not in NVD corpus,,
+CVE-2026-134908,not in NVD corpus,,
 CVE-2026-135278,review,low,a:siemens:mendix_runtime_v9(low)|o:siemens:mendix_runtime_v10_firmware(low)|o:siemens:mendix_runtime_v11.12_firmware(low)|o:siemens:mendix_runtime_v11.6_firmware(low)|o:siemens:mendix_runtime_v11_firmware(low)
 CVE-2026-13584,review,low,a:mitsubishielectric:ac_servo_melservo-j5_mr-j5-g(low)|a:mitsubishielectric:ac_servo_melservo-j5_mr-j5-g-hs(low)|a:mitsubishielectric:ac_servo_melservo-j5_mr-j5-g-ll(low)|a:mitsubishielectric:ac_servo_melservo-j5_mr-j5-g-rj(low)|a:mitsubishielectric:ac_servo_melservo-j5_mr-j5d-g4(low)|a:mitsubishielectric:ac_servo_melservo-j5_mr-j5w-g(low)|a:mitsubishielectric:ac_servo_melservo-jet_mr-jet-g(low)|a:mitsubishielectric:ac_servo_melservo-jet_mr-jet-g4-hs(low)|a:mitsubishielectric:analysis_support_software_melsoft_vima_sw1dnn-vima-m(low)|a:mitsubishielectric:cc-link_ie_tsn_communication_software_for_windows_sw1dnd-ccietct-m(low)|a:mitsubishielectric:cc-link_ie_tsn_compatible_coupler_nz2ct-gn(low)|a:mitsubishielectric:cc-link_ie_tsn_compatible_coupler_nz2ft-gn(low)|a:mitsubishielectric:cc-link_ie_tsn_interface_board_nz81gn11-sx(low)|a:mitsubishielectric:cc-link_ie_tsn_interface_board_nz81gn11-t2(low)|a:mitsubishielectric:cc-link_ie_tsn_master/local_module_designated_communication_lsi_sdk_sw1dnn-gn610src-m(low)|a:mitsubishielectric:energy_measuring_unit_cc-link_ie_tsn_communication_unit_emu4-cm-tsn(low)|a:mitsubishielectric:motion_control_software_swm-g(low)|a:mitsubishielectric:motion_control_software_swm-g-n1(low)|a:mitsubishielectric:remote_station_software_development_kit_sw1dnc-gnsdk1s-m(low)|a:mitsubishielectric:remote_station_software_development_kit_sw1dnc-gnsdk2s-m(low)|o:mitsubishielectric:ac_servo_melservo-j5_mr-md333g_firmware(low)|o:mitsubishielectric:analog-digital_converter_module_nz2gn2b-60ad4_firmware(low)|o:mitsubishielectric:analog-digital_converter_module_nz2gn2s-60ad4_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn12a2-16t_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn12a2-16te_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn12a4-16d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn12a4-16de_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn12a42-16dt_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn12a42-16dte_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-16d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-16t_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-16te_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-32d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-32dt_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-32dte_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-32t_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2b1-32te_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-16d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-16t_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-16te_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-32d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-32dt_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-32dte_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-32t_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gn2s1-32te_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gnce3-32d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gnce3-32dt_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gncf1-32d_firmware(low)|o:mitsubishielectric:block-type_remote_module_nz2gncf1-32t_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gns12a2-14dt_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gns12a2-16dte_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gnss2-16dte-k_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gnss2-16dte_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gnss2-8d-k_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gnss2-8d_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gnss2-8te-k_firmware(low)|o:mitsubishielectric:block-type_remote_module_with_safety_functions_nz2gnss2-8te_firmware(low)|o:mitsubishielectric:cc-link_ie_tsn-anywireaslink_bridge_module_nz2aw1gnal_firmware(low)|o:mitsubishielectric:cc-link_ie_tsn-cc-link_ie_field_network_bridge_module_nz2gn-gfb_firmware(low)|o:mitsubishielectric:cc-link_ie_tsn_communication_unit_gt25-j71gn13-t2_firmware(low)|o:mitsubishielectric:cc-link_ie_tsn_expansion_unit_fcu8-ex569_firmware(low)|o:mitsubishielectric:digital-analog_converter_module_nz2gn2b-60da4_firmware(low)|o:mitsubishielectric:digital-analog_converter_module_nz2gn2s-60da4_firmware(low)|o:mitsubishielectric:fpga_module_nz2gn2s-d41d01_firmware(low)|o:mitsubishielectric:fpga_module_nz2gn2s-d41p01_firmware(low)|o:mitsubishielectric:fpga_module_nz2gn2s-d41pd02_firmware(low)|o:mitsubishielectric:got3000_series_gt3708-xrba_firmware(low)|o:mitsubishielectric:got3000_series_gt3708-xrbd_firmware(low)|o:mitsubishielectric:got3000_series_gt3710-xrba_firmware(low)|o:mitsubishielectric:got3000_series_gt3710-xrbd_firmware(low)|o:mitsubishielectric:got3000_series_gt3712-wxcbd_firmware(low)|o:mitsubishielectric:got3000_series_gt3712-xrba_firmware(low)|o:mitsubishielectric:got3000_series_gt3712-xrbd_firmware(low)|o:mitsubishielectric:got3000_series_gt3715-fhcbd_firmware(low)|o:mitsubishielectric:got3000_series_gt3715-xrba_firmware(low)|o:mitsubishielectric:got3000_series_gt3715-xrbd_firmware(low)|o:mitsubishielectric:industrial_robot_cr800-d_series_controller_network_base_card_2f-dq535-tsn_firmware(low)|o:mitsubishielectric:inverter_fr-a800/f800/e800_series_fr-a800-gn_firmware(low)|o:mitsubishielectric:inverter_fr-a800/f800/e800_series_fr-a8ncg-s_firmware(low)|o:mitsubishielectric:inverter_fr-a800/f800/e800_series_fr-a8ncg_firmware(low)|o:mitsubishielectric:inverter_fr-a800/f800/e800_series_fr-e800-e_firmware(low)|o:mitsubishielectric:inverter_fr-a800/f800/e800_series_fr-e800-sce_firmware(low)|o:mitsubishielectric:inverter_fr-d800_series_fr-d800-e_firmware(low)|o:mitsubishielectric:liner_track_system_mtr-s_series_linear_track_control_module_mtr-scu00-4g_firmware(low)|o:mitsubishielectric:liner_track_system_mtr-s_series_linear_track_control_module_mtr-scu00-pg_firmware(low)|o:mitsubishielectric:master/local_module_designated_communication_lsi_devicekit_nz2kt-npetng51_firmware(low)|o:mitsubishielectric:master/local_module_fx5-cclgn-ms_firmware(low)|o:mitsubishielectric:master/local_module_rj71gn11-eip_firmware(low)|o:mitsubishielectric:master/local_module_rj71gn11-sx_firmware(low)|o:mitsubishielectric:master/local_module_rj71gn11-t2_firmware(low)|o:mitsubishielectric:melsec_iq-l_series_motion_module_ld78g16_firmware(low)|o:mitsubishielectric:melsec_iq-l_series_motion_module_ld78g4_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100-16-n32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100-16-p32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100-8-n32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100-8-p32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100s-16-n32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100s-16-p32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100s-8-n32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100s-8-p32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100s-n32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-f_model_mxf100s-p32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-r_model_mxr300-16_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-r_model_mxr300-32_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-r_model_mxr300-64_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-r_model_mxr500-128_firmware(low)|o:mitsubishielectric:melsec_mx_controller_mx-r_model_mxr500-256_firmware(low)|o:mitsubishielectric:motion_control_board_mr-em441g_firmware(low)|o:mitsubishielectric:motion_module_fx5-40ssc-g_firmware(low)|o:mitsubishielectric:motion_module_fx5-80ssc-g_firmware(low)|o:mitsubishielectric:motion_module_rd78g16_firmware(low)|o:mitsubishielectric:motion_module_rd78g4_firmware(low)|o:mitsubishielectric:motion_module_rd78g64_firmware(low)|o:mitsubishielectric:motion_module_rd78g8_firmware(low)|o:mitsubishielectric:motion_module_rd78ghv_firmware(low)|o:mitsubishielectric:motion_module_rd78ghw_firmware(low)|o:mitsubishielectric:remote_station_communication_lsi_with_gbe-phy_nz2gacp620-300_firmware(low)|o:mitsubishielectric:remote_station_communication_lsi_with_gbe-phy_nz2gacp620-60_firmware(low)|o:mitsubishielectric:remote_station_communication_lsi_with_gbe-phy_nz2gacp621-720_firmware(low)|o:mitsubishielectric:remote_station_communication_lsi_with_gbe-phy_nz2gacp621-90_firmware(low)|o:mitsubishielectric:tension_meter_lm7-1lg_firmware(low)|o:mitsubishielectric:tension_meter_lm7-2lg_firmware(low)
 CVE-2026-13743,review,low,o:cubespace:cw0057_reaction_wheel_firmware(low)
 CVE-2026-13768,review,low,a:mygardyn:gardyn_cloud_api(low)|a:mygardyn:gardyn_home(low)|a:mygardyn:gardyn_studio(low)
 CVE-2026-140180,not in NVD corpus,,
 CVE-2026-140264,not in NVD corpus,,
+CVE-2026-142466,not in NVD corpus,,
 CVE-2026-14480,feed,high,a:openplcproject:openplc(high)
 CVE-2026-14569,feed,medium,o:hitachienergy:rtu520_firmware(medium)|o:hitachienergy:rtu530_firmware(medium)|o:hitachienergy:rtu540_firmware(medium)|o:hitachienergy:rtu560_firmware(medium)
 CVE-2026-15340,review,low,a:savannah:lwip_smtp_client(low)
@@ -370,7 +387,7 @@ CVE-2026-77975,review,low,o:ebyte:ne2-d11_firmware(low)
 CVE-2026-77977,review,low,o:ebyte:na111-m_firmware(low)
 CVE-2026-78037,review,low,o:xiiaozet:lk100w_firmware(low)
 CVE-2026-78224,review,low,a:nextgen_healthcare:mirth_connect(low)
-CVE-2026-78225,review,low,a:wartsila:fos-onboard(low)
+CVE-2026-78225,review,low,a:wartsila:iot_gateway_and_mfd4000/mns35(low)|a:wartsila:navi-planner_5_or_smartlog_desktop(low)|o:wartsila:mfd4000/mns34_and_older_systems_firmware(low)
 CVE-2026-78239,review,low,o:xiiaozet:lk100w_firmware(low)
 CVE-2026-78556,review,low,a:siemens:industrial_edge_app_publisher(low)
 CVE-2026-78557,review,low,a:siemens:industrial_edge_app_publisher(low)
@@ -388,7 +405,7 @@ CVE-2026-81821,review,low,a:aveva:pipeline_integrity_monitor(low)
 CVE-2026-81822,review,low,a:aveva:pipeline_integrity_monitor(low)
 CVE-2026-81823,review,low,a:aveva:pipeline_integrity_monitor(low)
 CVE-2026-81824,review,low,a:aveva:pipeline_integrity_monitor(low)
-CVE-2026-81855,review,low,a:wartsila:fos-onboard(low)
+CVE-2026-81855,review,low,a:wartsila:iot_gateway_and_mfd4000/mns35(low)|a:wartsila:navi-planner_5_or_smartlog_desktop(low)|o:wartsila:mfd4000/mns34_and_older_systems_firmware(low)
 CVE-2026-81861,review,low,a:schneider-electric:scadapack_3xx(low)|a:schneider-electric:scadapack_470r(low)|a:schneider-electric:scadapack_47x(low)|a:schneider-electric:scadapack_47xd(low)|a:schneider-electric:scadapack_47xi(low)|a:schneider-electric:scadapack_57x(low)|o:schneider-electric:scadapack_312e_firmware(low)
 CVE-2026-82566,review,low,o:botslab:g980h_firmware(low)
 CVE-2026-82578,review,low,a:nextgen_healthcare:mirth_connect(low)
@@ -453,6 +470,7 @@ CVE-2026-90455,review,low,a:cisa:malcolm(low)
 CVE-2026-90456,review,low,a:cisa:malcolm(low)
 CVE-2026-90457,review,low,a:cisa:malcolm(low)
 CVE-2026-91018,review,low,a:lwip:api(low)
+CVE-2026-91031,not in NVD corpus,,
 CVE-2026-91191,review,low,o:lantronix:g520_firmware(low)
 CVE-2026-9140,review,low,a:rockwellautomation:1718-aentr/1719-aentr(low)
 CVE-2026-92450,feed,medium,o:kiloview:e3_firmware(medium)
