@@ -411,12 +411,11 @@ CVE-2026-105275,Deferred,0,0,False,2026-10-08,Satel,ICSA-26-281-03,True
 CVE-2026-105278,Awaiting Analysis,0,0,False,2026-10-08,Grid Protection Alliance,ICSA-26-281-02,True
 CVE-2026-105279,Deferred,0,0,False,2026-10-15,J4Care,ICSMA-26-288-02,True
 CVE-2026-105281,Awaiting Analysis,0,0,False,2026-10-08,Grid Protection Alliance,ICSA-26-281-02,True
-CVE-2026-10557,Deferred,0,0,False,2026-06-11,Yarbo,ICSA-26-162-01,True
 CVE-2026-105664,Deferred,0,0,False,2026-10-15,"Guangzhou Juan IoT Technology Co., Ltd.",ICSA-26-288-02,True
 CVE-2026-105667,Deferred,0,0,False,2026-10-15,J4Care,ICSMA-26-288-02,True
 CVE-2026-10573,Awaiting Analysis,0,0,False,2026-07-21,Rockwell Automation,ICSA-26-202-09,True
 CVE-2026-10577,Awaiting Analysis,0,0,False,2026-07-14,Rockwell Automation,ICSA-26-195-04,True
-CVE-2026-105819,NOT_IN_NVD,0,0,False,2026-12-10,Sunhillo,ICSA-26-344-05,True
+CVE-2026-105819,Received,0,0,False,2026-12-10,Sunhillo,ICSA-26-344-05,True
 CVE-2026-105960,Awaiting Analysis,0,0,False,2026-10-20,HMS Networks,ICSA-26-293-01,True
 CVE-2026-106087,Deferred,0,0,False,2026-10-27,Hitachi Energy,ICSA-26-302-02,True
 CVE-2026-106174,Awaiting Analysis,0,4,False,2026-08-11,Siemens,ICSA-26-225-06,False
@@ -481,16 +480,16 @@ CVE-2026-11856,Modified,1,0,True,2026-09-01,Hitachi Energy,ICSA-26-293-05,False
 CVE-2026-11889,Awaiting Analysis,0,0,False,2026-07-16,SALTO,ICSA-26-197-07,True
 CVE-2026-119055,Awaiting Analysis,0,0,False,2026-11-10,Schneider Electric,ICSA-26-328-02,True
 CVE-2026-11917,Awaiting Analysis,0,0,False,2026-07-14,Rockwell Automation,ICSA-26-204-05,True
-CVE-2026-119676,NOT_IN_NVD,0,0,False,2026-12-10,Sunhillo,ICSA-26-344-05,True
+CVE-2026-119676,Received,0,0,False,2026-12-10,Sunhillo,ICSA-26-344-05,True
 CVE-2026-120157,Awaiting Analysis,0,0,False,2026-11-17,Dorsett Controls,ICSA-26-321-01,True
 CVE-2026-120255,Awaiting Analysis,0,0,False,2026-11-17,Dorsett Controls,ICSA-26-321-01,True
 CVE-2026-120260,Awaiting Analysis,0,0,False,2026-11-17,Dorsett Controls,ICSA-26-321-01,True
 CVE-2026-120271,Awaiting Analysis,0,0,False,2026-11-17,Dorsett Controls,ICSA-26-321-01,True
 CVE-2026-120298,Awaiting Analysis,0,0,False,2026-11-17,Dorsett Controls,ICSA-26-321-01,True
 CVE-2026-12087,Deferred,0,0,False,2026-10-13,Siemens,ICSA-26-295-11,True
-CVE-2026-120992,NOT_IN_NVD,0,0,False,2026-12-10,CyberPower,ICSA-26-344-02,True
+CVE-2026-120992,Received,0,0,False,2026-12-10,CyberPower,ICSA-26-344-02,True
 CVE-2026-121810,Modified,21,0,True,2026-11-20,Siemens,ICSA-26-342-06,False
-CVE-2026-123004,NOT_IN_NVD,0,0,False,2026-12-10,CyberPower,ICSA-26-344-02,True
+CVE-2026-123004,Received,0,0,False,2026-12-10,CyberPower,ICSA-26-344-02,True
 CVE-2026-123007,Modified,25,0,True,2026-11-20,Siemens,ICSA-26-342-06,False
 CVE-2026-12352,Awaiting Analysis,0,0,False,2026-07-07,Digi International,ICSA-26-188-07,True
 CVE-2026-123633,Modified,26,0,True,2026-11-20,Siemens,ICSA-26-342-06,False
@@ -505,19 +504,19 @@ CVE-2026-125132,Awaiting Analysis,0,0,False,2026-11-19,libumqtt,ICSA-26-323-03,T
 CVE-2026-125273,Awaiting Analysis,0,0,False,2026-11-19,Elecbrakes,ICSA-26-323-02,True
 CVE-2026-12562,Deferred,0,0,False,2026-07-30,Toptech Systems,ICSA-26-211-03,True
 CVE-2026-12578,Deferred,0,0,False,2026-06-25,Delta Electronics,ICSA-26-176-06,True
-CVE-2026-125935,NOT_IN_NVD,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
-CVE-2026-125936,NOT_IN_NVD,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
-CVE-2026-125937,NOT_IN_NVD,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
-CVE-2026-125938,NOT_IN_NVD,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
+CVE-2026-125935,Received,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
+CVE-2026-125936,Received,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
+CVE-2026-125937,Received,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
+CVE-2026-125938,Received,0,0,False,2026-12-10,Sungrow,ICSA-26-344-04,True
 CVE-2026-126088,Awaiting Analysis,0,0,False,2026-11-19,Autonomy Logic,ICSA-26-323-01,True
 CVE-2026-126500,Awaiting Analysis,0,0,False,2026-12-01,OFFIS DCMTK,ICSMA-26-335-02,True
 CVE-2026-12659,Awaiting Analysis,0,0,False,2026-07-16,Rockwell Automation,ICSA-26-197-08,True
 CVE-2026-12661,Awaiting Analysis,0,0,False,2026-09-01,Rockwell Automation,ICSA-26-244-06,True
 CVE-2026-12663,Awaiting Analysis,0,0,False,2026-09-03,Rockwell Automation,ICSA-26-246-03,True
-CVE-2026-126927,NOT_IN_NVD,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
-CVE-2026-126928,NOT_IN_NVD,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
-CVE-2026-126929,NOT_IN_NVD,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
-CVE-2026-126930,NOT_IN_NVD,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
+CVE-2026-126927,Received,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
+CVE-2026-126928,Received,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
+CVE-2026-126929,Received,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
+CVE-2026-126930,Received,0,0,False,2026-12-10,Dynon,ICSA-26-344-03,True
 CVE-2026-12705,Deferred,0,0,False,2026-07-17,ABB,ICSA-26-209-07,True
 CVE-2026-127280,Awaiting Analysis,0,0,False,2026-11-24,AutomationDirect,ICSA-26-328-01,True
 CVE-2026-128050,Awaiting Analysis,0,0,False,2026-12-01,Innovar Healthcare|Nextgen Healthcare|Open Integration Engine,ICSMA-26-335-01,True
@@ -531,7 +530,7 @@ CVE-2026-12927,Awaiting Analysis,0,0,False,2026-07-14,Schneider Electric,ICSA-26
 CVE-2026-12948,Awaiting Analysis,0,0,False,2026-07-07,Digi International,ICSA-26-188-07,True
 CVE-2026-129519,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-129713,Awaiting Analysis,0,0,False,2026-11-24,Danfoss,ICSA-26-328-03,True
-CVE-2026-129747,NOT_IN_NVD,0,0,False,2026-12-10,"Cirrus Link Solutions, LLC",ICSA-26-344-01,True
+CVE-2026-129747,Received,0,0,False,2026-12-10,"Cirrus Link Solutions, LLC",ICSA-26-344-01,True
 CVE-2026-130431,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-130825,Awaiting Analysis,0,0,False,2026-12-10,Mindray,ICSMA-26-344-01,True
 CVE-2026-130826,Awaiting Analysis,0,0,False,2026-12-10,Mindray,ICSMA-26-344-01,True
@@ -548,7 +547,7 @@ CVE-2026-133559,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-133567,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-134586,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-134901,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
-CVE-2026-134908,NOT_IN_NVD,0,0,False,2026-12-10,"Cirrus Link Solutions, LLC",ICSA-26-344-01,True
+CVE-2026-134908,Received,0,0,False,2026-12-10,"Cirrus Link Solutions, LLC",ICSA-26-344-01,True
 CVE-2026-135278,Awaiting Analysis,0,0,False,2026-11-27,Siemens,ICSA-26-342-09,True
 CVE-2026-13584,Deferred,0,0,False,2026-07-30,Mitsubishi Electric,ICSA-26-211-07,True
 CVE-2026-13743,Awaiting Analysis,0,0,False,2026-07-02,CubeSpace,ICSA-26-183-02,True
@@ -556,7 +555,7 @@ CVE-2026-13768,Deferred,0,0,False,2026-07-02,Gardyn,ICSA-26-183-03,True
 CVE-2026-140180,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-140264,Awaiting Analysis,0,0,False,2026-12-08,CISA,ICSA-26-342-02,True
 CVE-2026-14227,Deferred,0,0,True,2026-07-30,MikroTik,ICSA-26-211-01,False
-CVE-2026-142466,NOT_IN_NVD,0,0,False,2026-12-10,Systerel,ICSA-26-344-06,True
+CVE-2026-142466,Deferred,0,0,False,2026-12-10,Systerel,ICSA-26-344-06,True
 CVE-2026-14480,Deferred,0,0,False,2026-07-09,OpenPLC,ICSA-26-190-01,True
 CVE-2026-14569,Awaiting Analysis,0,0,False,2026-11-24,Hitachi Energy,ICSA-26-342-03,True
 CVE-2026-1502,Awaiting Analysis,0,0,True,2026-10-13,Siemens,ICSA-26-295-11,False
@@ -724,7 +723,6 @@ CVE-2026-27875,Awaiting Analysis,0,0,False,2026-08-20,Johnson Controls Inc.,ICSA
 CVE-2026-28388,Modified,7,0,True,2026-09-01,Hitachi Energy,ICSA-26-293-05,False
 CVE-2026-28698,Deferred,0,0,False,2026-07-23,Pronetiqs,ICSA-26-204-04,True
 CVE-2026-28701,Analyzed,9,0,False,2026-06-25,Daktronics,ICSA-26-176-04,False
-CVE-2026-28742,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
 CVE-2026-28745,Awaiting Analysis,0,0,False,2026-10-08,Red Lion Controls,ICSA-26-281-01,True
 CVE-2026-29797,Awaiting Analysis,0,0,False,2026-10-08,Red Lion Controls,ICSA-26-281-01,True
 CVE-2026-3014,Awaiting Analysis,0,0,False,2026-08-11,Siemens,ICSA-26-225-09,True
@@ -746,7 +744,7 @@ CVE-2026-31423,Modified,18,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295
 CVE-2026-31424,Modified,13,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
 CVE-2026-31427,Modified,12,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
 CVE-2026-31428,Modified,12,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
-CVE-2026-31431,Analyzed,207,42,True,2026-06-11,ABB|B&R Industrial Automation GmbH|Siemens,ICSA-26-174-06|ICSA-26-195-02|ICSA-26-209-04|ICSA-26-260-06|ICSA-26-265-04,False
+CVE-2026-31431,Analyzed,207,42,True,2026-06-25,ABB|Siemens,ICSA-26-195-02|ICSA-26-209-04|ICSA-26-260-06|ICSA-26-265-04,False
 CVE-2026-31441,Modified,14,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
 CVE-2026-31446,Modified,19,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
 CVE-2026-31447,Modified,12,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
@@ -863,10 +861,8 @@ CVE-2026-41080,Modified,1,0,False,2026-11-24,Hitachi Energy,ICSA-26-342-03,False
 CVE-2026-41989,Modified,3,0,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
 CVE-2026-42496,Modified,1,5,False,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-42497,Modified,1,0,False,2026-10-13,Siemens,ICSA-26-295-11,False
-CVE-2026-42932,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
 CVE-2026-42933,Deferred,0,0,False,2026-07-23,Pronetiqs,ICSA-26-204-04,True
 CVE-2026-42945,Modified,13,47,True,2026-06-30,Hitachi Energy,ICSA-26-188-03,False
-CVE-2026-42947,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
 CVE-2026-42952,Deferred,0,0,False,2026-07-07,Hydro-Québec,ICSA-26-188-01,True
 CVE-2026-42953,Awaiting Analysis,0,0,True,2026-07-07,Labcenter Electronics,ICSA-26-188-06,False
 CVE-2026-42958,Awaiting Analysis,0,0,True,2026-07-07,Labcenter Electronics,ICSA-26-188-06,False
@@ -898,13 +894,12 @@ CVE-2026-43114,Modified,9,23,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-43116,Modified,7,0,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
 CVE-2026-43117,Modified,9,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-43216,Modified,3,0,False,2026-10-13,Siemens,ICSA-26-295-11,False
-CVE-2026-43284,Modified,7,41,False,2026-06-11,B&R Industrial Automation GmbH|Hitachi Energy|Siemens,ICSA-26-174-06|ICSA-26-209-04|ICSA-26-225-04|ICSA-26-302-03,False
+CVE-2026-43284,Modified,7,41,False,2026-07-14,Hitachi Energy|Siemens,ICSA-26-209-04|ICSA-26-225-04|ICSA-26-302-03,False
 CVE-2026-43303,Modified,8,0,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
 CVE-2026-43350,Modified,4,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-43421,Modified,6,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-43492,Modified,7,0,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
 CVE-2026-43493,Modified,7,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
-CVE-2026-43494,Modified,10,8,False,2026-06-11,B&R Industrial Automation GmbH,ICSA-26-174-06,False
 CVE-2026-43496,Modified,9,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-43499,Modified,5,0,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
 CVE-2026-43500,Modified,7,10,True,2026-07-28,Hitachi Energy,ICSA-26-225-04,False
@@ -1000,7 +995,7 @@ CVE-2026-46234,Modified,7,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-46243,Modified,18,37,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-46275,Modified,15,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-46294,Modified,12,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
-CVE-2026-46300,Analyzed,40,40,False,2026-06-11,B&R Industrial Automation GmbH|Siemens,ICSA-26-174-06|ICSA-26-209-04,False
+CVE-2026-46300,Analyzed,40,40,False,2026-07-14,Siemens,ICSA-26-209-04,False
 CVE-2026-46303,Modified,15,0,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
 CVE-2026-46304,Modified,13,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-46306,Modified,5,0,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
@@ -1010,14 +1005,13 @@ CVE-2026-46321,Modified,14,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-46322,Modified,12,0,False,2026-10-13,Siemens,ICSA-26-295-16,False
 CVE-2026-46323,Modified,9,19,False,2026-10-13,Siemens,ICSA-26-295-11|ICSA-26-295-16,False
 CVE-2026-46331,Modified,16,40,False,2026-10-13,Siemens,ICSA-26-295-16,False
-CVE-2026-46333,Modified,14,34,False,2026-06-11,B&R Industrial Automation GmbH|Siemens,ICSA-26-174-06|ICSA-26-209-04|ICSA-26-295-11,False
+CVE-2026-46333,Modified,14,34,False,2026-07-14,Siemens,ICSA-26-209-04|ICSA-26-295-11,False
 CVE-2026-48192,Deferred,0,0,False,2026-06-30,Siemens,ICSA-26-188-04,True
 CVE-2026-48959,Deferred,0,0,False,2026-10-13,Siemens,ICSA-26-295-11,True
 CVE-2026-48962,Deferred,0,17,False,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-49033,Awaiting Analysis,0,0,True,2026-07-07,Labcenter Electronics,ICSA-26-188-06,False
 CVE-2026-49035,Deferred,0,0,True,2026-07-23,MZ Automation,ICSA-26-204-06,False
 CVE-2026-50003,Deferred,0,0,False,2026-06-30,OFFIS,ICSMA-26-181-01,True
-CVE-2026-50005,Deferred,0,0,False,2026-06-11,Brickcom,ICSA-26-162-03,True
 CVE-2026-50032,Deferred,0,0,True,2026-07-23,MZ Automation,ICSA-26-204-06,False
 CVE-2026-50034,Awaiting Analysis,0,0,False,2026-06-18,Apollo Pharmacy,ICSMA-26-169-01,True
 CVE-2026-50039,Deferred,0,0,True,2026-07-23,MZ Automation,ICSA-26-204-06,False
@@ -1031,15 +1025,10 @@ CVE-2026-50062,Analyzed,22,0,False,2026-08-11,Siemens,ICSA-26-225-12,False
 CVE-2026-50063,Analyzed,22,0,False,2026-08-11,Siemens,ICSA-26-225-12,False
 CVE-2026-50064,Analyzed,22,0,False,2026-08-11,Siemens,ICSA-26-225-12,False
 CVE-2026-50093,Deferred,0,0,False,2026-09-08,Siemens,ICSA-26-265-03,True
-CVE-2026-50099,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
-CVE-2026-50101,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
 CVE-2026-50103,Deferred,0,0,True,2026-07-23,MZ Automation,ICSA-26-204-06,False
-CVE-2026-50108,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
 CVE-2026-50110,Deferred,0,0,True,2026-06-30,StoneFly,ICSA-26-181-06,False
 CVE-2026-50176,Deferred,0,0,False,2026-06-25,EVoke Systems,ICSA-26-176-02,True
 CVE-2026-50219,Modified,1,0,False,2026-10-13,Siemens,ICSA-26-295-11,False
-CVE-2026-50244,Deferred,0,0,False,2026-06-11,Naxclow,ICSA-26-162-02,True
-CVE-2026-50245,Deferred,0,0,False,2026-06-11,Brickcom,ICSA-26-162-03,True
 CVE-2026-50254,Deferred,0,0,False,2026-06-30,OFFIS,ICSMA-26-181-01,True
 CVE-2026-5121,Modified,8,78,True,2026-07-14,Siemens,ICSA-26-202-04,False
 CVE-2026-52866,Awaiting Analysis,0,0,False,2026-06-18,Apollo Pharmacy,ICSMA-26-169-01,True
@@ -1289,7 +1278,6 @@ CVE-2026-72510,Awaiting Analysis,0,0,False,2026-09-29,Toptech Systems,ICSA-26-27
 CVE-2026-72522,Deferred,0,0,False,2026-10-13,Hitachi Energy|Siemens,ICSA-26-295-11|ICSA-26-342-03,True
 CVE-2026-72895,Deferred,0,0,False,2026-10-13,Siemens,ICSA-26-295-07,True
 CVE-2026-73125,Deferred,0,0,False,2026-08-25,Ebyte,ICSA-26-237-06|ICSA-26-239-05,True
-CVE-2026-7368,Deferred,0,0,False,2026-06-11,Yarbo,ICSA-26-162-01,True
 CVE-2026-73807,Deferred,0,0,True,2026-09-15,mySCADA Technologies,ICSA-26-258-03,False
 CVE-2026-73809,Deferred,0,0,False,2026-08-25,Ebyte,ICSA-26-237-06|ICSA-26-239-05,True
 CVE-2026-73819,Deferred,0,0,False,2026-08-27,Ebyte,ICSA-26-239-05,True
@@ -1424,7 +1412,7 @@ CVE-2026-90456,Awaiting Analysis,0,0,False,2026-09-11,CISA,ICSA-26-254-01,True
 CVE-2026-90457,Awaiting Analysis,0,0,False,2026-09-11,CISA,ICSA-26-254-01,True
 CVE-2026-9079,Modified,1,0,True,2026-09-01,Hitachi Energy,ICSA-26-293-05,False
 CVE-2026-91018,Awaiting Analysis,0,0,False,2026-09-22,lwIP,ICSA-26-265-02,True
-CVE-2026-91031,NOT_IN_NVD,0,0,False,2026-12-10,Sunhillo,ICSA-26-344-05,True
+CVE-2026-91031,Received,0,0,False,2026-12-10,Sunhillo,ICSA-26-344-05,True
 CVE-2026-9108,Analyzed,5,0,False,2026-07-21,Rockwell Automation,ICSA-26-202-10,False
 CVE-2026-91191,Awaiting Analysis,0,0,False,2026-09-29,Lantronix,ICSA-26-272-01,True
 CVE-2026-9127,Analyzed,4,0,False,2026-07-21,Rockwell Automation,ICSA-26-202-10,False
