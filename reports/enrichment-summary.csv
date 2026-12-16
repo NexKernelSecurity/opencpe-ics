@@ -154,7 +154,7 @@ CVE-2026-128061,review,low,a:innovar_healthcare:bridgelink(low)|a:nextgen_health
 CVE-2026-128062,review,low,a:innovar_healthcare:bridgelink(low)|a:nextgen_healthcare:mirth_connect(low)|a:open_integration_engine:engine(low)
 CVE-2026-12818,feed,medium,o:deltaww:dvp-12se_firmware(medium)
 CVE-2026-12819,feed,medium,o:deltaww:dvp-12se_firmware(medium)
-CVE-2026-128787,not in NVD corpus,,
+CVE-2026-128787,review,low,a:mitsubishielectric:mitsubishi_electric_gx_works3(low)
 CVE-2026-12927,review,low,a:schneider-electric:igss_definition(low)
 CVE-2026-12948,feed,medium,o:digi:one_ia_firmware(low)|o:digi:one_ia_firmware(medium)|o:digi:one_sp_firmware(low)|o:digi:one_sp_firmware(medium)|o:digi:one_sp_ia_firmware(low)|o:digi:portserver_ts_firmware(medium)
 CVE-2026-129519,review,low,a:cisa:malcolm(low)
@@ -189,20 +189,20 @@ CVE-2026-13768,review,low,a:mygardyn:gardyn_cloud_api(low)|a:mygardyn:gardyn_hom
 CVE-2026-137897,review,low,a:siemens:debsbom(low)
 CVE-2026-140180,review,low,a:cisa:malcolm(low)
 CVE-2026-140264,review,low,a:cisa:malcolm(low)
-CVE-2026-140285,not in NVD corpus,,
-CVE-2026-140286,not in NVD corpus,,
-CVE-2026-140287,not in NVD corpus,,
-CVE-2026-140288,not in NVD corpus,,
-CVE-2026-140296,not in NVD corpus,,
-CVE-2026-140305,not in NVD corpus,,
-CVE-2026-140308,not in NVD corpus,,
-CVE-2026-140309,not in NVD corpus,,
-CVE-2026-140310,not in NVD corpus,,
-CVE-2026-140311,not in NVD corpus,,
+CVE-2026-140285,review,low,a:cisa:malcolm(low)
+CVE-2026-140286,review,low,a:cisa:malcolm(low)
+CVE-2026-140287,review,low,a:cisa:malcolm(low)
+CVE-2026-140288,review,low,a:cisa:malcolm(low)
+CVE-2026-140296,review,low,a:cisa:malcolm(low)
+CVE-2026-140305,review,low,a:cisa:malcolm(low)
+CVE-2026-140308,review,low,a:cisa:malcolm(low)
+CVE-2026-140309,review,low,a:cisa:malcolm(low)
+CVE-2026-140310,review,low,a:cisa:malcolm(low)
+CVE-2026-140311,review,low,a:cisa:malcolm(low)
 CVE-2026-142466,review,low,a:systerel:s2opc(low)
 CVE-2026-14480,feed,high,a:openplcproject:openplc(high)
 CVE-2026-14569,feed,medium,o:hitachienergy:rtu520_firmware(medium)|o:hitachienergy:rtu530_firmware(medium)|o:hitachienergy:rtu540_firmware(medium)|o:hitachienergy:rtu560_firmware(medium)
-CVE-2026-146700,not in NVD corpus,,
+CVE-2026-146700,review,low,a:advance_care:ip_nurse_call_system(low)
 CVE-2026-15340,review,low,a:savannah:lwip_smtp_client(low)
 CVE-2026-15352,review,low,a:nasa:core_flight_system_health_&_safety(low)
 CVE-2026-15688,feed,high,a:mitsubishielectric:gx_works3(high)|a:mitsubishielectric:motion_control_setting(medium)
