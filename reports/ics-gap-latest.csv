@@ -400,7 +400,7 @@ CVE-2026-101194,Awaiting Analysis,0,0,False,2026-12-08,Siemens,ICSA-26-349-06,Tr
 CVE-2026-101197,Awaiting Analysis,0,0,False,2026-12-08,Siemens,ICSA-26-349-10,True
 CVE-2026-101198,Awaiting Analysis,0,0,False,2026-12-08,Siemens,ICSA-26-349-10,True
 CVE-2026-101199,Awaiting Analysis,0,0,False,2026-12-08,Siemens,ICSA-26-349-06,True
-CVE-2026-102010,Awaiting Analysis,0,160,False,2026-10-13,Siemens,ICSA-26-295-11,False
+CVE-2026-102010,Awaiting Analysis,0,166,False,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-102073,Awaiting Analysis,0,0,False,2026-10-13,Siemens,ICSA-26-295-08,True
 CVE-2026-102074,Awaiting Analysis,0,0,False,2026-10-13,Siemens,ICSA-26-295-08,True
 CVE-2026-102075,Awaiting Analysis,0,0,False,2026-10-13,Siemens,ICSA-26-295-08,True
@@ -1567,7 +1567,7 @@ CVE-2026-94592,Awaiting Analysis,0,0,False,2026-10-01,Armatura LLC,ICSA-26-274-0
 CVE-2026-94593,Awaiting Analysis,0,0,False,2026-10-01,Armatura LLC,ICSA-26-274-01,True
 CVE-2026-94594,Awaiting Analysis,0,0,False,2026-10-01,Armatura LLC,ICSA-26-274-01,True
 CVE-2026-95102,Awaiting Analysis,0,0,False,2026-10-01,Monta,ICSA-26-274-02,True
-CVE-2026-95619,Awaiting Analysis,0,144,False,2026-10-13,Siemens,ICSA-26-295-11,False
+CVE-2026-95619,Awaiting Analysis,0,150,False,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-9621,Awaiting Analysis,0,0,False,2026-09-01,Rockwell Automation,ICSA-26-244-01,True
 CVE-2026-9622,Awaiting Analysis,0,0,False,2026-09-01,Rockwell Automation,ICSA-26-244-01,True
 CVE-2026-9624,Awaiting Analysis,0,0,False,2026-09-01,Rockwell Automation,ICSA-26-244-01,True
