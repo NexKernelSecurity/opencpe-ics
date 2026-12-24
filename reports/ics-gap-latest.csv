@@ -118,7 +118,6 @@ CVE-2025-11698,Awaiting Analysis,0,0,False,2026-07-16,Rockwell Automation,ICSA-2
 CVE-2025-12011,Awaiting Analysis,0,0,False,2026-07-16,Rockwell Automation,ICSA-26-197-06,True
 CVE-2025-12012,Awaiting Analysis,0,0,False,2026-07-16,Rockwell Automation,ICSA-26-197-06,True
 CVE-2025-12768,Awaiting Analysis,0,0,False,2026-09-01,Rockwell Automation,ICSA-26-244-06,True
-CVE-2025-13162,Awaiting Analysis,0,0,False,2026-06-23,ABB,ICSA-26-195-01,True
 CVE-2025-13223,Analyzed,2,0,True,2026-07-14,Siemens,ICSA-26-202-06,False
 CVE-2025-14847,Analyzed,6,0,False,2026-07-30,ABB,ICSA-26-218-01,False
 CVE-2025-15467,Modified,5,65,True,2026-07-14,Siemens,ICSA-26-209-01,False
@@ -651,7 +650,6 @@ CVE-2026-17539,Awaiting Analysis,0,0,False,2026-09-01,Hitachi Energy,ICSA-26-293
 CVE-2026-17583,Analyzed,8,0,False,2026-08-04,Thermo Fisher,ICSMA-26-216-01,False
 CVE-2026-18064,Awaiting Analysis,0,0,False,2026-07-30,NASA,ICSA-26-211-06,True
 CVE-2026-18164,Deferred,0,0,False,2026-08-13,Flow Neuroscience,ICSMA-26-225-01,True
-CVE-2026-1840,Deferred,0,0,False,2026-06-23,Hubbell,ICSA-26-174-07,True
 CVE-2026-18411,Deferred,0,0,False,2026-08-04,Acrisure,ICSA-26-216-01,True
 CVE-2026-18503,Awaiting Analysis,0,0,True,2026-10-13,Siemens,ICSA-26-295-11,False
 CVE-2026-18717,Deferred,0,0,False,2026-08-27,Applied Systems Engineering,ICSA-26-239-04,True
